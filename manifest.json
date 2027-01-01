@@ -8,7 +8,7 @@
     {
       "id": "sociolandia",
       "name": "Sociolandia",
-      "version": 1.0.0 ,
+      "version": 1,
       "mc": "26.1.2",
       "loader": "fabric",
       "desc": "Modpack oficial con mods, shaders y texturas",
@@ -24,10 +24,10 @@
     {
       "id": "helysora",
       "name": "Helysora",
-      "version": 1.0.0,
+      "version": 1,
       "mc": "26.4",
       "loader": "fabric",
-      "desc": "Helysora 1.0.0: iluminación atmosférica, nubes en movimiento, sol y luna detallados, reflejos y luces dinámicas configurables. Las olas costeras y estelas de bote pertenecen al mod opcional Thalysora.",
+      "desc": "Helysora 1.0.0 combina una iluminación atmosférica, cielos dinámicos y reflejos detallados con un diseño ligero y optimizado. Ideal para disfrutar de un Minecraft visualmente atractivo sin sacrificar innecesariamente el rendimiento. Las olas costeras y estelas pertenecen al mod opcional Thalysora.",
       "author": "Norvy",
       "icon": "icons/HelysoraLogo.png",
       "preview": "previews/1.png",
@@ -40,6 +40,26 @@
       "file": "https://github.com/Norvyz/modpack-oficial/releases/download/shader-helysora/Helysora-1.0.0-26.4.zip",
       "sha256": "09c18fcf0493cad08d09e3f4aaa29bc91b834239f3badd1a8760dde980bc911b",
       "size": 371350
+    },
+    {
+      "id": "helysora-ultra",
+      "name": "Helysora Ultra",
+      "version": 1,
+      "mc": "26.4",
+      "loader": "fabric",
+      "desc": "Helysora Ultra 1.0.0 ofrece mayor resolución, texturas más detalladas y mejoras visuales en la iluminación, las sombras y la atmósfera. Diseñado para quienes buscan una experiencia más inmersiva y cuentan con mayor potencia gráfica.",
+      "author": "Norvy",
+      "icon": "icons/HelysoraLogo.png",
+      "preview": "previews/1ultra1.png",
+      "previews": [
+        "previews/1ultra1.png",
+        "previews/ultra2.png",
+        "previews/ultra3.png",
+        "previews/ultra4.png"
+      ],
+      "file": "https://github.com/Norvyz/modpack-oficial/releases/download/shader-helysora-ultra/Helysora.Ultra.1.0.0-26.4.zip",
+      "sha256": "ffb93dd4049e5199c869122ef66e72f39f088564698302ece8261d31a4766fb4",
+      "size": 942658
     }
   ],
   "texturepacks": [],
@@ -47,20 +67,20 @@
     {
       "id": "thalysora",
       "name": "Thalysora",
-      "version": 1.0.0,
+      "version": 2,
       "mc": "26.4",
       "loader": "fabric",
-      "desc": "Thalysora 1.0.0: olas costeras, espuma, estelas de botes y sonidos ambientales del agua. Mod visual para Fabric con Fabric API, compatible con Helysora y utilizable sin shader.",
+      "desc": "Thalysora 1.0.1 renueva el aspecto de las olas, la espuma costera y las estelas de los botes, con mejoras visuales y sonidos ambientales del agua. Compatible con Helysora y Helysora Ultra; también funciona sin shaders. Requiere Fabric API.",
       "author": "Norvy",
       "icon": "icons/Thalysora-Logo.png",
-      "preview": "previews/Mod1.png",
+      "preview": "previews/modr1.png",
       "previews": [
-        "previews/Mod1.png",
-        "previews/Mod2.png"
+        "previews/modr1.png",
+        "previews/modr2.png"
       ],
-      "file": "https://github.com/Norvyz/modpack-oficial/releases/download/mod-thalysora/Thalysora-1.0.0-Fabric-26.4.jar",
-      "sha256": "4c6e1cfe21534d30d14dee587da47001cd8789873c7f953de04c884eb1920346",
-      "size": 263578
+      "file": "https://github.com/Norvyz/modpack-oficial/releases/download/mod-thalysora-1.0.1/Thalysora-1.0.1-Fabric-26.4.jar",
+      "sha256": "310b4d434467c81b63b47f154ef51101775a34aea61c821fa411ab53f9eeff61",
+      "size": 528566
     }
   ]
 }
