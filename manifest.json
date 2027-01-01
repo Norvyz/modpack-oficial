@@ -20,6 +20,47 @@
       "size": 215514127
     }
   ],
-  "shaders": [],
-  "texturepacks": []
+  "shaders": [
+    {
+      "id": "helysora",
+      "name": "Helysora",
+      "version": 1,
+      "mc": "26.4",
+      "loader": "fabric",
+      "desc": "Helysora 1.0.0: iluminación atmosférica, nubes en movimiento, sol y luna detallados, reflejos y luces dinámicas configurables. Las olas costeras y estelas de bote pertenecen al mod opcional Thalysora.",
+      "author": "Norvy",
+      "icon": "icons/HelysoraLogo.png",
+      "preview": "previews/1.png",
+      "previews": [
+        "previews/1.png",
+        "previews/2.png",
+        "previews/3.png",
+        "previews/4.png"
+      ],
+      "file": "https://github.com/Norvyz/modpack-oficial/releases/download/shader-helysora/Helysora-1.0.0-26.4.zip",
+      "sha256": "09c18fcf0493cad08d09e3f4aaa29bc91b834239f3badd1a8760dde980bc911b",
+      "size": 371350
+    }
+  ],
+  "texturepacks": [],
+  "mods": [
+    {
+      "id": "thalysora",
+      "name": "Thalysora",
+      "version": 1,
+      "mc": "26.4",
+      "loader": "fabric",
+      "desc": "Thalysora 1.0.0: olas costeras, espuma, estelas de botes y sonidos ambientales del agua. Mod visual para Fabric con Fabric API, compatible con Helysora y utilizable sin shader.",
+      "author": "Norvy",
+      "icon": "icons/Thalysora-Logo.png",
+      "preview": "previews/Mod1.png",
+      "previews": [
+        "previews/Mod1.png",
+        "previews/Mod2.png"
+      ],
+      "file": "https://github.com/Norvyz/modpack-oficial/releases/download/mod-thalysora/Thalysora-1.0.0-Fabric-26.4.jar",
+      "sha256": "4c6e1cfe21534d30d14dee587da47001cd8789873c7f953de04c884eb1920346",
+      "size": 263578
+    }
+  ]
 }
