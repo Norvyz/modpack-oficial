@@ -8,7 +8,7 @@
     {
       "id": "sociolandia",
       "name": "Sociolandia",
-      "version": 1,
+      "version": 1.0.0 ,
       "mc": "26.1.2",
       "loader": "fabric",
       "desc": "Modpack oficial con mods, shaders y texturas",
@@ -24,7 +24,7 @@
     {
       "id": "helysora",
       "name": "Helysora",
-      "version": 1,
+      "version": 1.0.0,
       "mc": "26.4",
       "loader": "fabric",
       "desc": "Helysora 1.0.0: iluminación atmosférica, nubes en movimiento, sol y luna detallados, reflejos y luces dinámicas configurables. Las olas costeras y estelas de bote pertenecen al mod opcional Thalysora.",
@@ -47,7 +47,7 @@
     {
       "id": "thalysora",
       "name": "Thalysora",
-      "version": 1,
+      "version": 1.0.0,
       "mc": "26.4",
       "loader": "fabric",
       "desc": "Thalysora 1.0.0: olas costeras, espuma, estelas de botes y sonidos ambientales del agua. Mod visual para Fabric con Fabric API, compatible con Helysora y utilizable sin shader.",
