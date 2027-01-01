@@ -13,7 +13,7 @@
       "loader": "fabric",
       "desc": "Modpack oficial con mods, shaders y texturas",
       "icon": "icons/sociolandia.png",
-      "preview": "previews/sociolandia.jpg",
+      "preview": "previews/sociolandia.png",
       "server": true,
       "file": "https://github.com/Norvyz/modpack-oficial/releases/download/modpack-sociolandia/Sociolandia-1.mrpack",
       "sha256": "c6f2de7cbb6b6a6d64e0cc1a8298c7132a16290ec8006026988fa5d1f9467c49",
